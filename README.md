@@ -75,6 +75,7 @@ Vault를 쓰지 않는다면 `secret.yaml`을 일반 `Secret`(또는 Sealed Secr
 | `SHEET_FORGE_MINIO_ENDPOINT` | 저장소 `호스트:포트` (S3 API 포트, 보통 9000) |
 | `SHEET_FORGE_MINIO_BUCKET` | 저장소 버킷 이름 |
 | `SHEET_FORGE_SMTP_*` | 메일 서버 주소·포트·사용자·보내는 사람 |
+| `SHEET_FORGE_MODEL_PRICES` | (선택) 모델 단가 덮어쓰기(100만 토큰당 USD). `모델=입력/출력[/이미지출력]`을 `;`로 이음. 기본 모델 3개는 API 코드에 단가가 있으니, 공급자가 가격을 바꿨거나 다른 모델을 쓸 때만 적음. 비용은 개발자 도구에만 USD로 표시 |
 
 전체 환경 변수는 [sheet-forge-api](https://github.com/tsungmnli/sheet-forge-api)의 README를 보세요.
 
@@ -123,7 +124,7 @@ kubectl -n <네임스페이스> exec deploy/api-deployment -- python scripts/inv
   ```bash
   kubectl -n <네임스페이스> rollout restart deploy/api-deployment deploy/worker-deployment
   ```
-  인식 엔진이나 LLM 키를 바꿀 때도 같습니다.
+  인식 엔진, LLM 키, 모델 단가를 바꿀 때도 같습니다.
 
 ## 문제가 생기면
 

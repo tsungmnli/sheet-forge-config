@@ -27,5 +27,10 @@ data:
   SHEET_FORGE_MAX_FIGURES: "200"
   SHEET_FORGE_MAX_IMAGE_BYTES: "5242880"
   SHEET_FORGE_MAX_BODY_BYTES: "33554432"
+  # 비용 표시(개발자 도구, USD). 선생님 화면에는 금액을 보이지 않는다.
+  # 모델 단가는 API 코드 기본값을 쓴다(2026-11 가격표, 100만 토큰당 USD):
+  #   gemini-3-pro-image 2.00/12.00/이미지 120.00, gemini-3.5-flash-lite 0.30/2.50, gemini-3.8-flash 0.75/3.75
+  # gemini-3.8-flash 는 2027-01-01 부터 1.50/7.50 으로 오른다. 그날 아래 주석을 풀 것(과거 기간 비용도 새 단가로 다시 계산된다).
+  # SHEET_FORGE_MODEL_PRICES: "gemini-3.8-flash=1.50/7.50"
   # uvicorn 워커 수(Dockerfile 기본 2). CPU/메모리 한도와 맞춰서 조정.
   WEB_CONCURRENCY: "2"
