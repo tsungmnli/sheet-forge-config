@@ -13,4 +13,4 @@ patches:
 images:
 - name: tsungmn/sheet-forge-web
   newName: tsungmn/sheet-forge-web
-  newTag: b76ab49c426857e6839b04b49da5d06fdb1c14e0
+  newTag: 352191d458f3ee4d5eebe6753650e9f542da4437
