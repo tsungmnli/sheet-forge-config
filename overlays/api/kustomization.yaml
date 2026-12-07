@@ -15,4 +15,4 @@ patches:
 images:
 - name: tsungmn/sheet-forge-api
   newName: tsungmn/sheet-forge-api
-  newTag: 0c472abae8b3942b2026757821f1247782bc00d3
+  newTag: 31a0b6e9d57d9f1333d5806512f4b5b374560a14
